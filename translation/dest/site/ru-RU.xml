@@ -560,7 +560,6 @@
   <string name="duration">Длительность</string>
   <string name="winner">Победитель</string>
   <string name="standings">Турнирная таблица</string>
-  <string name="createANewTournament">Создать турнир</string>
   <string name="tournamentCalendar">Турнирный календарь</string>
   <string name="conditionOfEntry">Условия участия:</string>
   <string name="advancedSettings">Дополнительные настройки</string>
@@ -788,7 +787,7 @@
   <string name="hostColorX">Цвет сеансёра: %s</string>
   <string name="yourPendingSimuls">Ваши предстоящие сеансы</string>
   <string name="createdSimuls">Недавно созданные сеансы</string>
-  <string name="hostANewSimul">Создать новый сеанс</string>
+  <string name="newSimul" comment="Text on a button to create a new simul.&#10;&#10;URL: https://lichess.org/simul">Новый сеанс одновременной игры</string>
   <string name="signUpToHostOrJoinASimul">Зарегистрируйтесь, чтобы организовать сеанс или присоединиться к нему</string>
   <string name="noSimulFound">Сеанс не найден</string>
   <string name="noSimulExplanation">Этот сеанс одновременной игры не существует.</string>
